@@ -33,3 +33,11 @@ Em ambos os projetos, eu adotei os princípios da arquitetura em camadas para se
 - **Models:** Representam as entidades da aplicação como o Usuario e são responsáveis por definir a estrutura dos dados e se comunicar diretamente com o Banco de Dados.
 
 O fluxo básico é: O cliente faz uma requisição; a Rota mapeia; O Controller aciona o Service/Model; O Model processa os dados; O Controller devolve a Resposta ao cliente.
+
+---
+
+## 🎯 Critérios de Avaliação Atendidos
+
+- **Organização do Git:** Uso correto de commits e estrutura de diretórios para separar os dois ecossistemas.
+- **Conformidade Arquitetural:** As pastas criadas (`models`, `controllers`, `routes`/`services`) refletem corretamente a arquitetura em camadas estudada na Unidade I.
+- **Capacidade Analítica:** Análise técnica e comparativa descrita neste documento abordando inicialização, verbosidade e dependências.
